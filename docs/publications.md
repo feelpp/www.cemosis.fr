@@ -37,9 +37,12 @@ offline fallback should be updated.
 
 ## Automatic updates
 
-`.github/workflows/site.yml` harvests before every main-branch deployment and on
-a weekly schedule (Monday 05:23 UTC). A scheduled run builds and deploys fresh
-references and statistics through the existing GitHub Pages workflow. It does
+`.github/workflows/site.yml` harvests before every main-branch deployment and
+daily at **00:23 Europe/Paris**, including automatic summer/winter time changes
+using GitHub Actions' [timezone-aware schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onschedule).
+A scheduled run builds, checks and deploys fresh references and statistics
+through the existing GitHub Pages workflow. On HAL failure the last valid
+checked-in snapshot is retained with a workflow warning. The workflow does
 not commit generated data back to Git. Pull requests and offline local builds use
 the checked-in snapshot. The schedule starts working once the workflow is on the
 repository's default `main` branch; GitHub can delay scheduled runs.
