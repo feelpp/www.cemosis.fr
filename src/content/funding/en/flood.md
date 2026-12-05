@@ -10,7 +10,7 @@ period: "Late September – late November 2026"
 image: "/images/chicago/river-lake.png"
 imageAlt: "Ktirio urban reconstruction showing buildings, river and lake in Chicago."
 imageCaption: "Ktirio urban geometry illustrates the modelling context of FLOOD."
-order: 5
+order: 6
 ---
 
 An **INSMI–CNRS visiting research position (“poste rouge”)** supports the stay of **Abdoulaye Samaké**, a researcher at the **Université des Sciences, des Techniques et des Technologies de Bamako (USTTB)** in Mali, at Cemosis / IRMA, University of Strasbourg, from **late September to late November 2026**.

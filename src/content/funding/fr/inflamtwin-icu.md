@@ -9,7 +9,7 @@ category: "Projet de recherche"
 image: "/images/inflamtwin-icu/pipeline.svg"
 imageAlt: "Schéma reliant données de réanimation, jumeau numérique et trajectoires incertaines."
 imageCaption: "Illustration conceptuelle de la démarche proposée."
-order: 8
+order: 9
 ---
 
 ## Un projet en préparation

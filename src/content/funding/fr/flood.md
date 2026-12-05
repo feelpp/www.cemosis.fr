@@ -10,7 +10,7 @@ period: "Fin septembre – fin novembre 2026"
 image: "/images/chicago/river-lake.png"
 imageAlt: "Reconstruction urbaine Ktirio des bâtiments, de la rivière et du lac à Chicago."
 imageCaption: "Géométrie urbaine Ktirio illustrant le contexte de modélisation de FLOOD."
-order: 5
+order: 6
 ---
 
 Le **poste rouge INSMI–CNRS 2026** permet d’accueillir **Abdoulaye Samaké**, chercheur à l’**Université des sciences, des techniques et des technologies de Bamako (USTTB)**, au Mali, de **fin septembre à fin novembre 2026** à Cemosis / IRMA, Université de Strasbourg.

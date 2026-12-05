@@ -10,7 +10,7 @@ period: "January 2025–2027"
 image: "/images/brain-organ-on-chip/chip.png"
 imageAlt: "Brain organ-on-chip held between gloved fingers."
 imageCaption: "Brain organ-on-chip experimental device, from the project presentation."
-order: 7
+order: 8
 ---
 
 ## From microscopy to a digital model

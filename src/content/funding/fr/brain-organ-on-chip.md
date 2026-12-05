@@ -10,7 +10,7 @@ period: "Janvier 2025–2027"
 image: "/images/brain-organ-on-chip/chip.png"
 imageAlt: "Puce cérébrale entre des doigts gantés."
 imageCaption: "Dispositif expérimental de puce cérébrale, issu de la présentation du projet."
-order: 7
+order: 8
 ---
 
 ## De la microscopie au modèle numérique

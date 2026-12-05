@@ -10,7 +10,7 @@ period: "2026–2030"
 image: "/images/jnl-g/magnet-power-cooling.png"
 imageAlt: "Diagram of the LNCMI magnet, electrical power supply and cooling installations."
 imageCaption: "Magnet, power supply and cooling: systems represented in the JNL-G digital twin."
-order: 2
+order: 3
 source: "https://anr.fr/Projet-ANR-25-CE46-1157"
 ---
 

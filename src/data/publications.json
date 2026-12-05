@@ -3,8 +3,8 @@
     "source": "HAL",
     "collection": "CEMOSIS",
     "query": "collCode_s:CEMOSIS",
-    "harvested_at": "2026-11-10T03:06:22.210133+00:00",
-    "total_count": 96
+    "harvested_at": "2026-12-05T06:30:01.165222+00:00",
+    "total_count": 97
   },
   "publications": [
     {
@@ -62,9 +62,74 @@
       }
     },
     {
-      "publication_type": "preprint",
-      "publication_type_label": "Preprint / unpublished",
-      "hal_doc_type": "UNDEFINED",
+      "publication_type": "conference-paper",
+      "publication_type_label": "Conference paper",
+      "hal_doc_type": "COMM",
+      "hal_doc_type_label": "",
+      "hal_id": "hal-05893890",
+      "hal_version": 1,
+      "hal_versions_found": 1,
+      "url": "https://hal.science/hal-05893890v1",
+      "title": "Ktirio Urban Building: Reproducible Scenario-Based Urban Energy Ensembles with MPI and Streaming Statistics",
+      "authors": [
+        "Juliette Antonczak",
+        "Vincent Chabannes",
+        "Javier Cladellas",
+        "Gwennolé Chappron",
+        "Philippe Pinçon",
+        "Christophe Prud'Homme"
+      ],
+      "date": "2026-08-31",
+      "year": 2026,
+      "type": "COMM",
+      "journal": "",
+      "conference": "2nd Workshop on Advancements of Global Challenges Applications (AGCA), PPAM 2026",
+      "doi": "",
+      "abstract": "Comparing urban operating strategies requires separating the effects of controls from uncertain building properties. We present Ktirio Urban Building (KUB), an ensemble workflow connecting versioned urban resources, operating scenarios and retained parameter samples to two levels of Message Passing Interface (MPI) parallelism and mergeable statistics. We define overheating duration and severity and show why their time reductions must precede ensemble aggregation. A Strasbourg summer baseline involving hundreds of realizations and several thousand buildings exhibits substantial spatial differences and asymmetric overheating distributions. Integrating an ensemble-mean temperature trajectory understates expected severity in the retained illustrations despite modest temperature bands. An exploratory paired night-ventilation pilot shows substantial reductions in cumulative exposure, with cooling persisting into the day. Outdoor-temperature gating shortens purge operation while retaining less of the overheating benefit, making the physical control tradeoff explicit. Together, these results connect physical scenario interpretation and statistical reduction order to an explicit ensemble design, providing a reproducible basis for urban energy scenario studies on high-performance computing (HPC) systems.",
+      "keywords": [
+        "Urban building energy modeling",
+        "Scenario-based simulation",
+        "Uncertainty quantification",
+        "Streaming statistics",
+        "HPC",
+        "Reproducibility"
+      ],
+      "domains": [
+        "0.info",
+        "1.info.info-dc"
+      ],
+      "open_access": false,
+      "citation": "Juliette Antonczak, Vincent Chabannes, Javier Cladellas, Gwennolé Chappron, Philippe Pinçon, et al.. Ktirio Urban Building: Reproducible Scenario-Based Urban Energy Ensembles with MPI and Streaming Statistics. <i>2nd Workshop on Advancements of Global Challenges Applications (AGCA), PPAM 2026</i>, Aug 2026, Poznań, Poland. <a target=\"_blank\" href=\"https://hal.science/hal-05893890v1\">&#x27E8;hal-05893890&#x27E9;</a>",
+      "pdf_url": "",
+      "funding": {
+        "funding_s": [],
+        "anrProjectReference_s": [
+          "ANR-22-EXNU-0002",
+          "ANR-22-EXNU-0006"
+        ],
+        "anrProjectAcronym_s": [
+          "Exa-MA",
+          "Exa-DI"
+        ],
+        "anrProjectTitle_s": [
+          "Methods and Algorithms for Exascale",
+          "Development and integration project"
+        ],
+        "europeanProjectReference_s": [
+          "101093457"
+        ],
+        "europeanProjectAcronym_s": [
+          "HiDALGO2"
+        ],
+        "europeanProjectTitle_s": [
+          "HPC and Big Data Technologies for Global Challenges"
+        ]
+      }
+    },
+    {
+      "publication_type": "conference-paper",
+      "publication_type_label": "Conference paper",
+      "hal_doc_type": "COMM",
       "hal_doc_type_label": "",
       "hal_id": "hal-05845796",
       "hal_version": 1,
@@ -76,28 +141,28 @@
         "Vincent Chabannes",
         "Christophe Prud'Homme"
       ],
-      "date": "2026-05-26",
+      "date": "2026-06-26",
       "year": 2026,
-      "type": "UNDEFINED",
+      "type": "COMM",
       "journal": "",
-      "conference": "",
-      "doi": "",
+      "conference": "1st Workshop in Sustainable Practices for Reproducibility in HPC (REPRO-HPC 2026), at ISC High Performance 2026",
+      "doi": "10.65590/conferences.v1i1.2",
       "abstract": "<div><p>The High-Performance Computing (HPC) community struggles with reproducibility due to complex software stacks, heterogeneous hardware, and expensive validation cycles. This contribution presents a layered reproducibility strategy in which Feel++ provides a traceable software supply chain and Ktirio Urban Buildings (KUB) builds on it to manage versioned urban-building data, executable simulations, and checksum-verifiable result artifacts. Feel++ treats continuous integration (CI) plans, CMake presets, packaging manifests, public software metadata, operations commands, containers, software bill of materials (SBOM)/provenance metadata, and Feel++ Benchmarking reports for Feel++ and KUB cases as repositoryowned artifacts. KUB applies this foundation to City Energy Model Database (CEMDB) datasets, manifests, Findable, Accessible, Interoperable, and Reusable (FAIR) packaging, and verifiable outputs for computationally expensive simulations. The case study shifts reproducibility from late manual packaging to an artifact chain linking source commits, packages, containers, benchmark configurations, dataset versions, provenance records, and generated results.</p></div>",
       "keywords": [
-        "Software provenance",
-        "Urban building simulation",
-        "Containerization",
-        "Continuous benchmarking",
-        "Reproducibility",
+        "High-performance computing reproducibility continuous benchmarking software provenance containerization urban building simulation",
         "High-performance computing",
-        "High-performance computing reproducibility continuous benchmarking software provenance containerization urban building simulation"
+        "Reproducibility",
+        "Continuous benchmarking",
+        "Software provenance",
+        "Containerization",
+        "Urban building simulation"
       ],
       "domains": [
         "0.info",
         "1.info.info-dc"
       ],
       "open_access": true,
-      "citation": "Javier Cladellas, Vincent Chabannes, Christophe Prud'Homme. Layered Reproducibility for High-Performance Computing Applications: The Feel++ and Ktirio Urban Buildings Case Study. 2026. <a target=\"_blank\" href=\"https://hal.science/hal-05845796v1\">&#x27E8;hal-05845796&#x27E9;</a>",
+      "citation": "Javier Cladellas, Vincent Chabannes, Christophe Prud'Homme. Layered Reproducibility for High-Performance Computing Applications: The Feel++ and Ktirio Urban Buildings Case Study. <i>1st Workshop in Sustainable Practices for Reproducibility in HPC (REPRO-HPC 2026), at ISC High Performance 2026</i>, Jun 2026, Hamburg, Germany. <a target=\"_blank\" href=\"https://dx.doi.org/10.65590/conferences.v1i1.2\">&#x27E8;10.65590/conferences.v1i1.2&#x27E9;</a>. <a target=\"_blank\" href=\"https://hal.science/hal-05845796v1\">&#x27E8;hal-05845796&#x27E9;</a>",
       "pdf_url": "https://hal.science/hal-05845796/document",
       "funding": {
         "funding_s": [],

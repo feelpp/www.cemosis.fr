@@ -40,6 +40,14 @@ projects:
     publicationMatching:
       names: [Exa-MA, ExaMA, Methods and Algorithms for Exascale]
 
+  exadi:
+    grants:
+      - reference: ANR-22-EXNU-0006
+        program: ANR · NumPEx
+        source: https://anr.fr/ProjetIA-22-EXNU-0006
+    publicationMatching:
+      names: [Exa-DI, Development and integration project]
+
   hidalgo2:
     publicationMatching:
       references: ['101093457']
@@ -87,6 +95,7 @@ projects:
     fundedBy:
       - project: hidalgo2
       - project: exama
+      - project: exadi
 
   cifre-avnir-energy:
     publicationMatching:

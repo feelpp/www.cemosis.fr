@@ -10,7 +10,7 @@ period: "2026–2029"
 image: "/images/cifre/industrial-structure.png"
 imageAlt: "Transport of a large cylindrical industrial structure."
 imageCaption: "Illustration of the CIFRE partnership with AVNIR Energy."
-order: 4
+order: 5
 ---
 
 This CIFRE partnership brings together **AVNIR Energy** and **Cemosis / IRMA, University of Strasbourg**, for the PhD of **Hanna Chetouane**, a former CSMI master’s student, supervised by **Christophe Prud’homme**.

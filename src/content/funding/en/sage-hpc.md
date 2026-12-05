@@ -9,7 +9,7 @@ period: "2026–2030"
 image: "/images/sage-hpc/benchmark-families.png"
 imageAlt: "Simulation collage illustrating numerical benchmark families."
 imageCaption: "Simulation benchmark families from the SAGE-HPC kickoff presentation."
-order: 1
+order: 2
 source: "https://numpex.org/fr/projets-appel-a-projets-2025/"
 ---
 

@@ -9,7 +9,7 @@ category: "Research project"
 image: "/images/inflamtwin-icu/pipeline.svg"
 imageAlt: "Diagram connecting ICU data, a digital twin and uncertain trajectories."
 imageCaption: "Conceptual illustration of the proposed approach."
-order: 8
+order: 9
 ---
 
 ## A project in preparation

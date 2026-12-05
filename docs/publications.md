@@ -98,8 +98,8 @@ projects:
 
 Funding relationships appear on the supported project's page and in a reverse
 “Supported projects” list on the funding project's page. OOC records Exa-MA
-support for HPC, HPDA and inverse problems; Ktirio records Exa-MA and HiDALGO2
-support, already described in its project text. These relationships do not
+support for HPC, HPDA and inverse problems; Ktirio records Exa-MA, Exa-DI and
+HiDALGO2 support, already described in its project text. These relationships do not
 propagate publication attribution: a paper acknowledging Exa-MA needs separate
 evidence to be attributed to OOC or Ktirio. HAL matching rules stay specific to
 each project. Exa-MA support is also recorded for SAGE-HPC, JNL-G, CIFRE AVNIR
@@ -132,8 +132,8 @@ aliases to the canonical project.
 Project-level `grants` are displayed on the project's own page and alongside
 its funding contributions to other projects. They also supply exact publication
 matching keys. SAGE-HPC uses **ANR-25-EXNU-0004**, verified in HAL's ANR project
-registry (record 307157); JNL-G uses **ANR-25-CE46-1157** and Exa-MA uses
-**ANR-22-EXNU-0002**.
+registry (record 307157); JNL-G uses **ANR-25-CE46-1157**, Exa-MA uses
+**ANR-22-EXNU-0002** and Exa-DI uses **ANR-22-EXNU-0006**.
 
 ITI IRMiA++ lists two supporting grants from its official acknowledgment:
 **ANR-10-IDEX-0002** (IdEx Unistra) and **ANR-20-SFRI-0012** (SFRI-STRAT’US).

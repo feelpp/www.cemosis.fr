@@ -10,7 +10,7 @@ period: "2026–2030"
 image: "/images/jnl-g/magnet-power-cooling.png"
 imageAlt: "Schéma de l’aimant du LNCMI et des installations électriques et de refroidissement."
 imageCaption: "Aimant, alimentation électrique et refroidissement : systèmes représentés dans le jumeau numérique JNL-G."
-order: 2
+order: 3
 source: "https://anr.fr/Projet-ANR-25-CE46-1157"
 ---
 
